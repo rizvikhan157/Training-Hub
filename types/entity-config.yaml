@@ -1,0 +1,11 @@
+Analysis:
+  prompt: >-
+    Analyze the requested ticker for a phone trader. Use web search for latest price, company earnings/fundamentals, recent news, technicals and Polymarket where relevant. companyName: name. headline: MAX 90 CHARACTERS verdict summary. verdict: Buy/Hold/Sell/Watch. confidence: 0-100. currentPrice: latest quote, 0 if not found. dayChangePct: day change %, 0 if not found. fundamentalSummary: MAX 100 WORDS. technicalSummary: MAX 100 WORDS. sentimentSummary: MAX 100 WORDS. riskSummary: MAX 80 WORDS. rsi: 0-100 or 50 if unknown. macdSignal: Bullish/Bearish/Neutral. movingAverageNote: MAX 60 CHARACTERS. peRatio: 0 if n/a. marketCapNote: MAX 60 CHARACTERS. polymarketNote: relevant odds or 'No relevant market'. sourcesNote: MAX 80 CHARACTERS. Do not give financial advice, frame as research.
+  title: "Analysis"
+  isImageOnly: false
+  primaryContentLabel: "Fundamental summary"
+  textModel: "auto"
+  historyContract:
+    strategy: "fields"
+    fields: ["ticker"]
+    instruction: "Do not repeat the same verdict wording as previous analyses."
